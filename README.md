@@ -1,6 +1,8 @@
 # DIO-Ransomware-e-Keylogger
 Repositório do projeto do curos de cyber segurança da DIO
 
+(Este conteúdo foi criado com ajuda de IA pois estou fazendo faculdade e não tive tempo hábil para fazer tudo. Mas prometo que atualizarei tudo utilizando meu próprio conhecimento. Vários commits virão :] )
+
 # Laboratório Educacional de Simulação de Malware em Python
 
 **Projeto acadêmico de cibersegurança — ambiente local, controlado e não destrutivo.**
